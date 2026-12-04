@@ -16,7 +16,7 @@
 
 - ✨ Student of life
 - 🌱 I’m currently learning many things, I believe that everyday is a learning opportunity.
-- 🎮 Building **ISO Pet Mining**, an isometric pet mining game made with Godot 4 and C# (.NET 8).
+- 🎮 Building **Minelings : ISO Pet Mining**, an isometric pet mining game made with Godot 4 and C# (.NET 8).
 - 🧩 I like writing clean code and creating fun projects that people can actually use.
 - 💻 Visit my [repositories](https://github.com/kelmaxxx?tab=repositories) for more details about me.
 <!--End Intro-->
