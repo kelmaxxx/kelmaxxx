@@ -31,7 +31,7 @@
 <!--Languages and Tools Section-->
 <h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ</h2>
 <p align="center">
-  <img src="./tech-stack.svg" alt="Godot, C#, .NET, JavaScript, PHP, Python, HTML, CSS, C++, Git, GitHub, VS Code" width="880" />
+  <img src="./tech-stack.svg" alt="Godot, C#, JavaScript, PHP, Python, HTML, CSS, C++, Git, GitHub, VS Code" width="880" />
 </p>
 <br />
 
