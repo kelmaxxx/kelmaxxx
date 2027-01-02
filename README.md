@@ -15,10 +15,10 @@
 <p align="left">I'm Abdul Malik Gampong, a 22-year-old self-taught developer. I build websites, mobile apps, and games, using AI tools along the way to help me design, code faster and being part of my development process.</p>
 
 -  Student of life
-- 🌱 I’m currently learning many things, I believe that everyday is a learning opportunity.
-- 🎮 Building **Minelings : ISO Pet Mining**, an isometric pet mining game made with Godot 4 and C# (.NET 8).
-- 🧩 I like writing clean code and creating fun projects that people can actually use.
-- 💻 Visit my [repositories](https://github.com/kelmaxxx?tab=repositories) for more details about me.
+-  I’m currently learning many things, I believe that everyday is a learning opportunity.
+-  Building **Minelings : ISO Pet Mining**, an isometric pet mining game made with Godot 4 and C# (.NET 8).
+-  I like writing clean code and creating fun projects that people can actually use.
+-  Visit my [repositories](https://github.com/kelmaxxx?tab=repositories) for more details about me.
 <!--End Intro-->
 
 <!--Profile Count Badge-->
@@ -46,7 +46,7 @@
 ---
 
 <!--Github Stats-->
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
+<h2 align="center"> Gɪᴛʜᴜʙ Sᴛᴀᴛs </h2>
 <div align="center">
   <img src="./github-metrics.svg" alt="GitHub metrics" />
 </div>
